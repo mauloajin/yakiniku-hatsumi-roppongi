@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "はつ美",
+    "weeklyHours": {
+      "日曜日の営業時間": "",
+      "月曜日の営業時間": "17:00-23:00",
+      "火曜日の営業時間": "17:00-23:00",
+      "水曜日の営業時間": "17:00-23:00",
+      "木曜日の営業時間": "17:00-23:00",
+      "金曜日の営業時間": "17:00-23:00",
+      "土曜日の営業時間": "17:00-23:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=3971435506492396698"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=3971435506492396698",
+    "https://www.hotpepper.jp/strJ004421122/",
+    "https://tabelog.com/tokyo/A1307/A130701/13307661/table/",
+    "https://restaurant.ikyu.com/147456/plan12437446",
+    "https://tabelog.com/tokyo/A1307/A130701/13307661/"
+  ],
+  "photoSource": {
+    "folder": "1V4AnsbsEhigH0ZqrJrRYN1EzT1HXR-MA",
+    "hero": {
+      "driveId": "1VFsOOhUGPcCG_fllJqm843fIJPGgX1iv",
+      "title": "六本木焼肉おすすめ.jpg",
+      "width": 640,
+      "height": 427
+    },
+    "detail": {
+      "driveId": "1GfoEfovo8TKkMv-bhN37BE7ooaFrqnPI",
+      "title": "IMG_4627.PNG",
+      "width": 1179,
+      "height": 1108
+    }
+  },
+  "omissions": [
+    "通常時間はGoogle CSVを優先して日英を統一。GoogleMaps公開名/NAP最終直接確認は親担当。",
+    "Instagramプロフィールの直接取得はwebアクセス制限。店舗のオーナー投稿にあるURLとの一致は確認済み。"
+  ]
+}
